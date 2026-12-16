@@ -45,3 +45,12 @@ Branch: `claude/bundbjaelke-dato`
 - Sætningen "Oplysningerne er givet efter bedste overbevisning og indgår ikke i en købsaftale." er fjernet fra sidefoden. Kun "Dronefoto: Den flyvende Svane" står tilbage.
 
 **Fortryd:** `git revert` på dette commit sætter sætningen tilbage.
+
+## 2026-12-17 · Nøgletal: "20 min. til Vejle" i stedet for fordelingen af jorden
+
+Branch: `claude/noegletal-vejle`
+
+- Nøgletallene under introen er nu fire: 28,2 ha · 20 min. til Vejle · 2 etager · 6,1 mio. De to tal "ca. 14 ha eng og natur" og "ca. 14 ha landbrugsjord" er fjernet derfra (fordelingen står stadig i faktatabellen).
+- På telefon står de fire tal nu i et 2 × 2-gitter (CSS: kun et ulige sidste tal fylder hele rækken).
+
+**Fortryd:** `git revert` på dette commit.

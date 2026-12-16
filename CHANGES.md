@@ -1,0 +1,19 @@
+# Ændringslog
+
+Kort log over ændringer på siden, og hvordan de fortrydes.
+Hver ændring er et commit i Git. Fortryd et commit med `git revert <commit>` (laver et nyt commit, der vender ændringen om; intet slettes).
+
+## 2026-12-16 · Menu, billedtæller og tre nye billeder
+
+Branch: `claude/menu-og-billeder`
+
+- **Menu:** "Stald og lade" tilføjet i både computer- og telefonmenuen (mellem Økologi og Muligheder). Sidste punkt hedder nu "Åbent hus" i begge menuer (før "Kontakt" på computer).
+- **Billedgalleri på telefon:** tælleren ("1 / 29") tæller nu selv billederne, så den ikke skal rettes, når der kommer billeder til.
+- **Nye billeder** (WebP i 640, 960, 1280 og 1500 px, let skærpet efter nedskalering):
+  - `img/up-dining-eve-*.webp`: spisepladsen på 1. sal om aftenen
+  - `img/up-stue-*.webp`: stuen på 1. sal
+  - `img/gaard-laenger-*.webp`: længerne med de røde porte og brostensgården
+  - Computer: ny række med to billeder fra 1. sal under Stuehuset; Stald og lade har nu tre billeder i stedet for to.
+  - Telefon: alle tre er lagt i billedgalleriet (nu 29 billeder). Lysboksen får dem automatisk.
+
+**Fortryd:** `git revert` på dette commit fjerner det hele igen, både kode og billedfiler.

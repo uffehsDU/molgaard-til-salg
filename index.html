@@ -225,7 +225,8 @@ body.mnav-on{overflow:hidden}
  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:var(--mk-bg,#fff);border-top:1px solid rgba(127,127,127,.25);box-shadow:0 -8px 24px rgba(0,0,0,.1)}
  .mbar a{flex:1;display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:10px;font:600 15px/1.2 system-ui,sans-serif;text-decoration:none;text-align:center;letter-spacing:0;text-transform:none}
  .mbar .a1{border:1.5px solid var(--mk-acc,#222);color:var(--mk-acc,#222)}
- .mbar .a2{background:var(--mk-acc,#222);color:var(--mk-fg,#fff)}
+ .mbar .a2{background:var(--mk-acc,#222);color:var(--mk-fg,#fff);flex-direction:column;gap:2px;font-size:14.5px;white-space:nowrap}
+ .mbar .a2 small{font:600 10.5px/1 system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;opacity:.75}
  body{padding-bottom:calc(78px + env(safe-area-inset-bottom))}
  .draft{font-size:12px!important;line-height:1.35!important;padding:5px 12px!important;gap:8px!important;flex-wrap:nowrap!important}
  .draft button{min-height:32px!important;padding:4px 12px!important;flex:none;white-space:nowrap}
@@ -450,8 +451,8 @@ body.mnav-on{overflow:hidden}
   <div class="in">
     <div class="lbl">Åbent hus</div>
     <h2>Kom og gå en tur i engen</h2>
-    <p>Mølgård skal opleves til fods. Vi holder åbent hus <strong>tirsdag den 29. december kl. 10–14</strong>, hvor vi viser rundt i huset, på jorden og ned til kilderne.</p>
-    <p>Tilmelding sker på e-mail til <a href="mailto:info@okohaven.dk?subject=%C3%85bent%20hus%20p%C3%A5%20M%C3%B8lg%C3%A5rd%2029.%20december">info@okohaven.dk</a>. Skriv også gerne, hvis I har spørgsmål, eller hvis I vil have kort og plantegning tilsendt på forhånd.</p>
+    <p>Mølgård skal opleves til fods. Vi holder åbent hus <strong style="white-space:nowrap">tirsdag den 29. december kl. 10–14</strong>, hvor vi viser rundt i huset, på jorden og ned til kilderne.</p>
+    <p>Tilmelding sker på e-mail til <a href="mailto:info@okohaven.dk?subject=%C3%85bent%20hus%20p%C3%A5%20M%C3%B8lg%C3%A5rd%2029.%20december">info@okohaven.dk</a>, og I modtager en bekræftelse retur. Skriv også gerne, hvis I har spørgsmål, eller hvis I vil have kort og plantegning tilsendt på forhånd.</p>
     <a class="btn" href="mailto:info@okohaven.dk?subject=%C3%85bent%20hus%20p%C3%A5%20M%C3%B8lg%C3%A5rd%2029.%20december">Tilmeld åbent hus</a>
   </div>
 </section>
@@ -459,7 +460,7 @@ body.mnav-on{overflow:hidden}
 <footer>Oplysningerne er givet efter bedste overbevisning og indgår ikke i en købsaftale.<br>Dronefoto: Den flyvende Svane</footer>
 <script>{const L=[...document.querySelectorAll('.chap-nav a')],S=L.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);if('IntersectionObserver' in window){const o=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){L.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id))}})},{rootMargin:'-45% 0px -50% 0px'});S.forEach(x=>o.observe(x))}}</script>
 <script>{const n=document.querySelector('.chap-nav'),c=document.querySelector('.cover');if(n&&c){const f=()=>n.classList.toggle('mini',window.scrollY>c.offsetHeight*0.6);f();window.addEventListener('scroll',f,{passive:true});window.addEventListener('resize',f)}}</script>
-<nav class="mbar" aria-label="Kontakt"><a class="a1" href="mailto:info@okohaven.dk?subject=Sp%C3%B8rgsm%C3%A5l%20om%20M%C3%B8lg%C3%A5rd">Skriv til os</a><a class="a2" href="mailto:info@okohaven.dk?subject=%C3%85bent%20hus%20p%C3%A5%20M%C3%B8lg%C3%A5rd%2029.%20december">Tilmeld åbent hus</a></nav>
+<nav class="mbar" aria-label="Kontakt"><a class="a1" href="mailto:info@okohaven.dk?subject=Sp%C3%B8rgsm%C3%A5l%20om%20M%C3%B8lg%C3%A5rd">Skriv til os</a><a class="a2" href="#kontakt"><small>Åbent hus</small>tir. 29. dec. kl. 10–14</a></nav>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Billeder" hidden><div class="lb-top"><span class="lb-n" aria-live="polite"></span><button type="button" class="lb-x" aria-label="Luk">×</button></div><div class="lb-stage"><button type="button" class="lb-nav lb-prev" aria-label="Forrige billede">‹</button><img alt=""><button type="button" class="lb-nav lb-next" aria-label="Næste billede">›</button></div><div class="lb-cap"></div></div>
 <script>{const lb=document.getElementById('lb'),im=lb.querySelector('img'),cap=lb.querySelector('.lb-cap'),num=lb.querySelector('.lb-n');
 const all=[...document.querySelectorAll('.cover img, main img')].filter(i=>!i.closest('.mg')&&!i.hasAttribute('data-nolb'));const seen=new Set(),P=[];

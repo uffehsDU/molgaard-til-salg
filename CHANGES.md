@@ -27,3 +27,13 @@ Branch: `claude/mobiltekst-og-gaardfoto`
 - **Stald og lade på computer:** nu to rækker med to billeder: Stalden og Laden, og derunder det nye billede og Gårdspladsen.
 
 **Fortryd:** `git revert` på dette commit. Vil man kun skjule afsnittene igen på telefon, sættes `.xm{display:none}` tilbage i `@media(max-width:760px)`.
+
+## 2026-12-16 · Dato i telefonens bundbjælke og bekræftelse ved tilmelding
+
+Branch: `claude/bundbjaelke-dato`
+
+- **Telefonens bundbjælke:** den højre knap viser nu datoen som fremhævning ("ÅBENT HUS / tir. 29. dec. kl. 10–14") i stedet for "Tilmeld åbent hus". Et tryk fører ned til afsnittet om åbent hus i stedet for at åbne en e-mail.
+- **Kontaktafsnittet:** "…info@okohaven.dk, og I modtager en bekræftelse retur." er tilføjet i teksten om tilmelding.
+- Dato og klokkeslæt holdes på én linje, så "kl. 10–14" ikke deles ved tankestregen.
+
+**Fortryd:** `git revert` på dette commit.

@@ -66,3 +66,11 @@ Branch: `claude/maskiner-og-billedflyt`
 - Billedet med hunden (`gaard-port`) er kun i telefongalleriet nu, så lysboksen på computer har 29 billeder (telefongalleriet har stadig 30).
 
 **Fortryd:** `git revert` på dette commit.
+
+## Klar til efter 29. december · Nyt åbent hus lørdag den 16. januar (ikke live endnu)
+
+Branch: `claude/efter-aabent-hus`
+
+- Datoen for åbent hus er ændret fra tirsdag den 29. december til lørdag den 16. januar, stadig kl. 10–14: i kontaktafsnittet, i e-mailens emne, i telefonens bundbjælke ("lør. 16. jan. kl. 10–14") og i beskrivelsen til Google/Facebook.
+
+**Fortryd:** `git revert` på dette commit sætter den 29. december tilbage.

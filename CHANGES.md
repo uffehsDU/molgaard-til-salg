@@ -37,3 +37,11 @@ Branch: `claude/bundbjaelke-dato`
 - Dato og klokkeslæt holdes på én linje, så "kl. 10–14" ikke deles ved tankestregen.
 
 **Fortryd:** `git revert` på dette commit.
+
+## 2026-12-16 · Forbehold fjernet fra bunden af siden
+
+Branch: `claude/bundbjaelke-dato`
+
+- Sætningen "Oplysningerne er givet efter bedste overbevisning og indgår ikke i en købsaftale." er fjernet fra sidefoden. Kun "Dronefoto: Den flyvende Svane" står tilbage.
+
+**Fortryd:** `git revert` på dette commit sætter sætningen tilbage.

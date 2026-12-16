@@ -17,3 +17,13 @@ Branch: `claude/menu-og-billeder`
   - Telefon: alle tre er lagt i billedgalleriet (nu 29 billeder). Lysboksen får dem automatisk.
 
 **Fortryd:** `git revert` på dette commit fjerner det hele igen, både kode og billedfiler.
+
+## 2026-12-16 · Tekst på telefon og ét billede mere
+
+Branch: `claude/mobiltekst-og-gaardfoto`
+
+- **Telefon:** de tre afsnit, der før var skjult på telefoner, vises nu også dér: vejen op til gården (intro), haven (Stuehuset) og huset fra 1916 (Plantegning). Ændringen er at fjerne `.xm{display:none}` i CSS'en.
+- **Nyt billede** `img/gaard-port-*.webp` (640, 960, 1280, 1600 px): længen med den røde dobbeltport og brostensgården, beskåret, så skammel og malerbøtte er væk. Ligger i telefongalleriet (nu 30 billeder) og på computer.
+- **Stald og lade på computer:** nu to rækker med to billeder: Stalden og Laden, og derunder det nye billede og Gårdspladsen.
+
+**Fortryd:** `git revert` på dette commit. Vil man kun skjule afsnittene igen på telefon, sættes `.xm{display:none}` tilbage i `@media(max-width:760px)`.

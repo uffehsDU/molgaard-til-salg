@@ -54,3 +54,15 @@ Branch: `claude/noegletal-vejle`
 - På telefon står de fire tal nu i et 2 × 2-gitter (CSS: kun et ulige sidste tal fylder hele rækken).
 
 **Fortryd:** `git revert` på dette commit.
+
+## 2026-12-17 · Slagleklipper og flytning af billeder
+
+Branch: `claude/maskiner-og-billedflyt`
+
+- **Maskinpark som tilkøb:** "slagleklipper" er tilføjet i listen over maskiner.
+- **Rækken med de to billeder af længerne** (rød port og sort sokkel) under Stald og lade er fjernet.
+- **Billedet af længerne med den røde port** (`gaard-laenger`) står nu i rækken under plantegningerne, nederst til venstre, hvor det store træ stod.
+- **Det store træ** (`big-tree`) står nu sammen med naturbillederne under "Unik natur" (gangbroen og engen), som derfor er tre billeder i stedet for to.
+- Billedet med hunden (`gaard-port`) er kun i telefongalleriet nu, så lysboksen på computer har 29 billeder (telefongalleriet har stadig 30).
+
+**Fortryd:** `git revert` på dette commit.

@@ -102,3 +102,11 @@ Branch: `claude/andel-kort`
 - **Åbent hus:** "Skriv også gerne, hvis I har spørgsmål, eller hvis I vil have kort og plantegning tilsendt på forhånd." er forkortet til "Skriv også gerne, hvis I har spørgsmål."
 
 **Fortryd:** `git revert` på de tre commits på denne branch.
+
+## 2026-12-21 · Kortere sætning om vinduerne
+
+Branch: `claude/vinduer-kort`
+
+- **Et gammelt hus med sjæl:** "i gammel stil med små ruder" er fjernet, så der nu står "de hvide dannebrogsvinduer rammer udsigten ind til haven og gårdspladsen".
+
+**Fortryd:** `git revert` på dette commit.

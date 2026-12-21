@@ -103,10 +103,11 @@ Branch: `claude/andel-kort`
 
 **Fortryd:** `git revert` på de tre commits på denne branch.
 
-## 2026-12-21 · Kortere sætning om vinduerne
+## 2026-12-21 · Kortere sætning om vinduerne og ny tekst om hestene
 
 Branch: `claude/vinduer-kort`
 
 - **Et gammelt hus med sjæl:** "i gammel stil med små ruder" er fjernet, så der nu står "de hvide dannebrogsvinduer rammer udsigten ind til haven og gårdspladsen".
+- **Kortet "Hestene og naturplejen":** teksten er skrevet om, så den ikke gentager sig selv: "Fjordhesten er en robust og nøjsom race, der går sikkert i det bakkede og våde terræn på engen. Der er mulighed for at tilkøbe hestene og fortsætte naturplejen, så plejen af engen kan fortsætte uden afbrydelse, og der er attraktive tilskud at søge til naturplejen."
 
-**Fortryd:** `git revert` på dette commit.
+**Fortryd:** `git revert` på de to commits på denne branch.

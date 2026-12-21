@@ -92,3 +92,11 @@ Branch: `claude/muligheder-forpagtning`
 - **Kortet "Andre dyr eller mere produktion":** ny sætning om mulighed for at forpagte et tilstødende græsareal hos naboen, så det samlede areal bliver ca. 37 ha.
 
 **Fortryd:** `git revert` på dette commit.
+
+## 2026-12-21 · Kortere sætning om køb af en andel
+
+Branch: `claude/andel-kort`
+
+- **Muligheder, indledningen:** "sammen med den nuværende forpagter" er fjernet, så sætningen nu lyder: "Man er også velkommen til at kontakte os, hvis man er interesseret i at købe en andel af ejendommen."
+
+**Fortryd:** `git revert` på dette commit.

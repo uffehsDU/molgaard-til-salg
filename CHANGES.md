@@ -67,10 +67,11 @@ Branch: `claude/maskiner-og-billedflyt`
 
 **Fortryd:** `git revert` på dette commit.
 
-## 2026-12-21 · Dannebrogsvinduer
+## 2026-12-21 · Dannebrogsvinduer og links om naturen
 
 Branch: `claude/dannebrogsvinduer`
 
 - **Tekst under "Et gammelt hus med sjæl":** "de hvide sprossevinduer i gammel stil" er rettet til "de hvide dannebrogsvinduer i gammel stil".
+- **Unik natur:** ny linje med links til Danmarks Naturfredningsforening, Vejle ("Mølgårde – overdrev, kilder og kær") og Jydsk Naturhistorisk Forenings beretning fra ekskursionen i 2021. Linkene åbner i en ny fane.
 
 **Fortryd:** `git revert` på dette commit.

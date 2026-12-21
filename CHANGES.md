@@ -75,3 +75,11 @@ Branch: `claude/dannebrogsvinduer`
 - **Unik natur:** ny linje med links til Danmarks Naturfredningsforening, Vejle ("Mølgårde – overdrev, kilder og kær") og Jydsk Naturhistorisk Forenings beretning fra ekskursionen i 2021. Linkene åbner i en ny fane.
 
 **Fortryd:** `git revert` på dette commit.
+
+## 2026-12-21 · Nyt link til Danmarks Naturfredningsforening
+
+Branch: `claude/dn-link`
+
+- **Unik natur:** linket "Mølgårde – overdrev, kilder og kær" peger nu på foreningens nye adresse (`…/naturomrader/molgarde-overdrev-kilder-og-kaer/`).
+
+**Fortryd:** `git revert` på dette commit.

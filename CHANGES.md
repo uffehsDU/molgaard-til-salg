@@ -66,3 +66,11 @@ Branch: `claude/maskiner-og-billedflyt`
 - Billedet med hunden (`gaard-port`) er kun i telefongalleriet nu, så lysboksen på computer har 29 billeder (telefongalleriet har stadig 30).
 
 **Fortryd:** `git revert` på dette commit.
+
+## 2026-12-21 · Dannebrogsvinduer
+
+Branch: `claude/dannebrogsvinduer`
+
+- **Tekst under "Et gammelt hus med sjæl":** "de hvide sprossevinduer i gammel stil" er rettet til "de hvide dannebrogsvinduer i gammel stil".
+
+**Fortryd:** `git revert` på dette commit.

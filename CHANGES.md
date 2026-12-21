@@ -93,11 +93,12 @@ Branch: `claude/muligheder-forpagtning`
 
 **Fortryd:** `git revert` på dette commit.
 
-## 2026-12-21 · Kortere sætning om køb af en andel, og hestene
+## 2026-12-21 · Kortere sætning om køb af en andel, hestene og åbent hus-teksten
 
 Branch: `claude/andel-kort`
 
 - **Muligheder, indledningen:** "sammen med den nuværende forpagter" er fjernet, så sætningen nu lyder: "Man er også velkommen til at kontakte os, hvis man er interesseret i at købe en andel af ejendommen."
 - **Kortet "Hestene og naturplejen":** "Er man interesseret i hestene, kan man tale med os om dem." er ændret til "Der er mulighed for at tilkøbe hestene og fortsætte naturplejen."
+- **Åbent hus:** "Skriv også gerne, hvis I har spørgsmål, eller hvis I vil have kort og plantegning tilsendt på forhånd." er forkortet til "Skriv også gerne, hvis I har spørgsmål."
 
-**Fortryd:** `git revert` på begge commits på denne branch.
+**Fortryd:** `git revert` på de tre commits på denne branch.

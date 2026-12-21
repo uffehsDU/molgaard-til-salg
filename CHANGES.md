@@ -83,3 +83,12 @@ Branch: `claude/dn-link`
 - **Unik natur:** linket "Mølgårde – overdrev, kilder og kær" peger nu på foreningens nye adresse (`…/naturomrader/molgarde-overdrev-kilder-og-kaer/`).
 
 **Fortryd:** `git revert` på dette commit.
+
+## 2026-12-21 · Ekstra jord og køb af en andel
+
+Branch: `claude/muligheder-forpagtning`
+
+- **Muligheder, indledningen:** ny sætning om, at man kan kontakte os, hvis man vil købe en andel af ejendommen sammen med den nuværende forpagter.
+- **Kortet "Andre dyr eller mere produktion":** ny sætning om mulighed for at forpagte et tilstødende græsareal hos naboen, så det samlede areal bliver ca. 37 ha.
+
+**Fortryd:** `git revert` på dette commit.

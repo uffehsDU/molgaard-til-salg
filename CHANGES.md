@@ -111,3 +111,12 @@ Branch: `claude/vinduer-kort`
 - **Kortet "Hestene og naturplejen":** teksten er skrevet om, så den ikke gentager sig selv: "Fjordhesten er en robust og nøjsom race, der går sikkert i det bakkede og våde terræn på engen. Der er mulighed for at tilkøbe hestene og fortsætte naturplejen, så plejen af engen kan fortsætte uden afbrydelse, og der er attraktive tilskud at søge til naturplejen."
 
 **Fortryd:** `git revert` på de to commits på denne branch.
+
+## 2026-12-30 · Nyt åbent hus: lørdag den 16. januar
+
+Branch: `claude/aabent-hus-16-januar` (bygget om på den nyeste main, da `claude/efter-aabent-hus` var lavet på en ældre version)
+
+- **Åbent hus:** datoen er ændret fra tirsdag den 29. december til lørdag den 16. januar kl. 10–14, i teksten, i emnelinjen på begge tilmeldingslinks og i knappen i bunden på telefon ("lør. 16. jan. kl. 10–14").
+- **Beskrivelse til Google og deling (meta og og:description):** "Åbent hus 16. januar."
+
+**Fortryd:** `git revert` på dette commit.
